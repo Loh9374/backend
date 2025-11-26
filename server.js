@@ -5,7 +5,9 @@ const path = require("path");
 const fs = require("fs"); // Import file system module
 
 const app = express();
-app.use(cors());
+app.use(cors({
+  origin: "https://frontend-k0b7.onrender.com"
+}));
 
 // IMPORTANT: Make the 'uploads' folder public so frontend can access files
 app.use("/uploads", express.static("uploads"));
